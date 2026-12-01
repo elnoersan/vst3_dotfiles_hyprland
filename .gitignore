@@ -1,0 +1,4 @@
+# Logs and build artifacts
+build/
+*.log
+.DS_Store

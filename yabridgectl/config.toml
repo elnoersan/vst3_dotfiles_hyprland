@@ -1,0 +1,8 @@
+yabridge_home = '/home/elnoersan/.local/share/yabridge'
+plugin_dirs = [
+    '/home/elnoersan/.wine/drive_c/Program Files/Common Files/VST3',
+    '/home/elnoersan/.wine/drive_c/Program Files/VSTPlugins',
+]
+vst2_location = 'centralized'
+no_verify = false
+blacklist = []
