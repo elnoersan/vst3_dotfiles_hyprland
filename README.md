@@ -108,3 +108,7 @@ If you use the AUR package, omit `yabridge_home` from `~/.config/yabridgectl/con
   YABRIDGE_DEBUG_LEVEL=1 carla-single vst3 ~/.vst3/yabridge/Neural\ DSP/Archetype\ Nolly\ X.vst3
   ```
   Look for `Initializing yabridge host version ba7022d` (or newer) and `info: DXVK: v3.2`.
+
+## KnowIssues
+
+- On any Neural DSP Preset Menu still buggy need drag and drop xml file to load
